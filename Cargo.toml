@@ -11,6 +11,7 @@ esp-println = { version = "0.18", features = ["esp32c6"] }
 esp-backtrace = { version = "0.20", features = ["esp32c6", "panic-handler", "println"] }
 esp-bootloader-esp-idf = { version = "0.6", features = ["esp32c6"] }
 ironcalc_base = { path = "../IronCalc/base", default-features = false }
+embedded-graphics = "0.8"
 
 [profile.release]
 opt-level = "s"
