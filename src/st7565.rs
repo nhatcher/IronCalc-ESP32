@@ -67,6 +67,7 @@ impl<'d> St7565<'d> {
     }
 
     /// true: every pixel on regardless of RAM (smoke test).
+    #[allow(dead_code)]
     pub fn all_pixels_on(&mut self, on: bool) {
         self.command(&[if on { 0xA5 } else { 0xA4 }]);
     }
